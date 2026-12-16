@@ -1,5 +1,6 @@
 assets/
 src/
+test/
 .idea/
 .gitattributes
 .babelrc

@@ -21,11 +21,13 @@
         "rollup-plugin-license": "^2.5.0",
         "rollup-plugin-livereload": "^2.0.5",
         "rollup-plugin-serve": "^1.1.0",
-        "rollup-plugin-terser": "^7.0.2"
+        "rollup-plugin-terser": "^7.0.2",
+        "typescript": "5.9.3"
     },
     "scripts": {
         "dev": "npx rollup -c -w",
-        "build": "npx rollup -c"
+        "build": "npx rollup -c",
+        "test": "tsc --project test/tsconfig.json"
     },
     "repository": {
         "type": "git",
