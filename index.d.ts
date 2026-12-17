@@ -21,7 +21,7 @@ declare module 'fitty' {
     function fitty(el: HTMLElement, options?: FittyOptions): FittyInstance;
     function fitty(el: string, options?: FittyOptions): FittyInstance[];
 
-    declare namespace fitty {
+    namespace fitty {
         let observeWindow: boolean;
         let observeWindowDelay: number;
         const fitAll: (options?: FittyOptions) => void;
